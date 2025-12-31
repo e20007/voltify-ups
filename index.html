@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltify D12 | Eco-Smart LTE UPS</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',
+                            primary: '#10b981', // Emerald
+                            accent: '#3b82f6', // Blue
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.15), transparent 40%),
+                        radial-gradient(circle at bottom left, rgba(59, 130, 246, 0.15), transparent 40%);
+        }
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="hero-gradient min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="w-full glass-panel fixed top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 font-heading font-bold text-2xl text-brand-primary tracking-wider">
+                    <i class="fa-solid fa-bolt mr-2"></i>VOLTIFY
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#features" class="hover:text-brand-primary px-3 py-2 rounded-md transition">Features</a>
+                        <a href="#specs" class="hover:text-brand-primary px-3 py-2 rounded-md transition">Specs</a>
+                        <a href="#manual" class="bg-brand-primary text-slate-900 hover:bg-emerald-400 px-4 py-2 rounded-full font-bold transition">
+                            <i class="fa-solid fa-download mr-2"></i>Manual
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 text-center md:text-left mb-12 md:mb-0">
+            <div class="inline-block px-4 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-sm mb-6">
+                Project EE356: Electronic Product Design
+            </div>
+            <h1 class="font-heading text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Powering Every <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-500">Possibility.</span>
+            </h1>
+            <p class="text-xl text-slate-400 mb-8 max-w-lg mx-auto md:mx-0">
+                The Voltify D12 is a sustainable, repairable, and solar-ready UPS designed to keep your LTE router online when the grid goes down.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="#manual" class="bg-brand-primary hover:bg-emerald-400 text-slate-900 font-bold py-3 px-8 rounded-lg transition transform hover:-translate-y-1">
+                    Download User Manual
+                </a>
+                <a href="#specs" class="border border-slate-600 hover:border-slate-400 text-white py-3 px-8 rounded-lg transition">
+                    View Specs
+                </a>
+            </div>
+        </div>
+        
+        <!-- Hero Visual/Graphic -->
+        <div class="md:w-1/2 relative flex justify-center">
+            <div class="relative w-full max-w-md aspect-square bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl border border-slate-700 shadow-2xl flex items-center justify-center overflow-hidden">
+                <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+                <!-- Abstract Representation of the Device -->
+                <div class="text-center z-10">
+                    <i class="fa-solid fa-wifi text-6xl text-slate-600 mb-4 block"></i>
+                    <div class="text-8xl font-heading font-bold text-white tracking-widest">D12</div>
+                    <div class="mt-4 flex justify-center gap-3">
+                        <div class="h-3 w-3 rounded-full bg-red-500 animate-pulse"></div>
+                        <div class="h-3 w-3 rounded-full bg-emerald-500 shadow-[0_0_10px_#10b981]"></div>
+                    </div>
+                    <p class="mt-4 text-emerald-400 font-mono text-sm">STATUS: ONLINE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="py-20 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Why Choose Voltify?</h2>
+                <p class="text-slate-400">Engineered for longevity, sustainability, and repairability.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-emerald-500/50 transition duration-300">
+                    <div class="h-12 w-12 bg-emerald-500/20 rounded-lg flex items-center justify-center text-emerald-400 text-2xl mb-6">
+                        <i class="fa-solid fa-battery-half"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Smart 80% Charge Limit</h3>
+                    <p class="text-slate-400">Our charging logic caps at 80% to double the lifespan of the Li-ion cells compared to standard UPS units.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-emerald-500/50 transition duration-300">
+                    <div class="h-12 w-12 bg-blue-500/20 rounded-lg flex items-center justify-center text-blue-400 text-2xl mb-6">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Solar Ready</h3>
+                    <p class="text-slate-400">Wide input range (5V-24V) allows direct connection to compatible PV panels for off-grid operation.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-emerald-500/50 transition duration-300">
+                    <div class="h-12 w-12 bg-purple-500/20 rounded-lg flex items-center justify-center text-purple-400 text-2xl mb-6">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">User Repairable</h3>
+                    <p class="text-slate-400">No glued cases. User-replaceable 18650 cells ensure you can maintain the device for years.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section id="specs" class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-10 text-center">Technical Specifications</h2>
+            
+            <div class="glass-panel rounded-2xl overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 border-b border-slate-700">
+                    <div class="p-6 border-b md:border-b-0 md:border-r border-slate-700">
+                        <span class="text-slate-400 block text-sm uppercase tracking-wider">Input Voltage</span>
+                        <span class="text-xl font-bold text-white">5V - 24V DC</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-slate-400 block text-sm uppercase tracking-wider">Output</span>
+                        <span class="text-xl font-bold text-white">12V / 1A (Dual Output)</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 border-b border-slate-700">
+                    <div class="p-6 border-b md:border-b-0 md:border-r border-slate-700">
+                        <span class="text-slate-400 block text-sm uppercase tracking-wider">Battery Capacity</span>
+                        <span class="text-xl font-bold text-white">25Wh (Li-ion Pack)</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-slate-400 block text-sm uppercase tracking-wider">Backup Time</span>
+                        <span class="text-xl font-bold text-white">Up to 8 Hours</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <div class="p-6 border-b md:border-b-0 md:border-r border-slate-700">
+                        <span class="text-slate-400 block text-sm uppercase tracking-wider">Charging Time</span>
+                        <span class="text-xl font-bold text-white">3 - 4 Hours</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-slate-400 block text-sm uppercase tracking-wider">Protection</span>
+                        <span class="text-xl font-bold text-white">Overcharge & Short-Circuit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="manual" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-emerald-900/20 to-blue-900/20"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Get Started with Voltify</h2>
+            <p class="text-lg text-slate-300 mb-8">Download the complete user manual for connection guides, safety instructions, and troubleshooting.</p>
+            
+            <div class="bg-slate-800 p-8 rounded-2xl inline-block max-w-md w-full border border-slate-700 shadow-xl">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center">
+                        <i class="fa-regular fa-file-pdf text-red-500 text-3xl mr-4"></i>
+                        <div class="text-left">
+                            <div class="font-bold text-white">Voltify D12 Manual.pdf</div>
+                            <div class="text-xs text-slate-500">2.4 MB • English</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- IMPORTANT: This href must match the filename uploaded to GitHub -->
+                <a href="./user manual.pdf" download class="block w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-bold py-3 rounded-lg transition text-center">
+                    <i class="fa-solid fa-download mr-2"></i> Download PDF
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <div class="font-heading font-bold text-2xl text-white mb-2">VOLTIFY</div>
+                <p class="text-slate-500 text-sm">University of Peradeniya</p>
+                <p class="text-slate-500 text-sm">Faculty of Engineering | Group 20</p>
+            </div>
+            <div class="text-slate-600 text-sm text-center md:text-right">
+                <p>&copy; 2025 Voltify Project.</p>
+                <p>Designed for EE356 Electronic Product Design.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
